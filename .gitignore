@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+Sales_Product_Price.txt
+Sales_Product_Price_by_Store.csv
+sales_forecasting_model.json
+weekly_sales_history.csv
